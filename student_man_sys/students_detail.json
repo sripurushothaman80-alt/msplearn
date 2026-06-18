@@ -1,0 +1,26 @@
+[
+      {
+            "ID_no": 11524040486,
+            "First_Name": "SRIPURUSHOTHAMAN",
+            "Last_name": "M",
+            "Date_of_Birth": "11/01/2007",
+            "Email_id": "sripurushothaman80@gmail.com",
+            "ph_no": 8903501746
+      },
+      {
+            "ID_no": 11524040474,
+            "First_Name": "siddharth",
+            "Last_name": "A",
+            "Date_of_Birth": "03/03/2007",
+            "Email_id": "siddu0307@gmail.com",
+            "ph_no": 1234567890
+      },
+      {
+            "ID_no": 11524040448,
+            "First_Name": "santhapriyan",
+            "Last_name": "r",
+            "Date_of_Birth": "12/12/2006",
+            "Email_id": "qwertyuio@gmai.com",
+            "ph_no": 1234567890
+      }
+]
