@@ -2,7 +2,8 @@ import operations as op
 import student_detailer_collecter as col
 def main():
     key = ["ID_no","First_Name","Last_name","Date_of_Birth","Email_id","ph_no"]
-    students = op.file_opener()
+    df = op.crud(r"students_detail.json",key=key)
+    
     while True:
         print("""\tTo Add student,#add
         To view students ,#students
@@ -11,28 +12,20 @@ def main():
         To delete, #delete
         to exit, #exit""")
         command = input("Enter the command:")
-        if command == '#add':
-           students = op.add(key,students)
-           print("Added!")
-        elif command == '#retrive':
+        choice = {"#add":df.add,"#studentS":df.print_}
+        choice_withid = {"#retrive":df.search,"#update":df.update,'#delete':df.delete}
+        x = choice.keys()
+        if command in choice.keys():
+            choice[command]()
+        elif command in choice_withid.keys():
             id = col.id_get()
-            op.search(id,students)
-        elif command == "#update":
-            id = col.id_get()
-            students = op.update(id,students)
-        elif command == '#delete':
-            id = col.id_get()
-            students = op.delete(id,students)
-        elif command == '#students':
-            op.print_(students)
+            choice_withid[command](id = id)
         elif command == '#exit':
-            op.file_closer(students)
+            df.file_closer()
             print("Bye!")
             break
         else:
             print("Invalid command")
             continue
 main()
-    
-
         
