@@ -60,7 +60,7 @@ class crud:
                         self.students.pop(self.students.index(student))
                         break
                     elif con == 'no':
-                        return students
+                        return
                     else:
                         print("Invalid")
                 print("Deleted!")        

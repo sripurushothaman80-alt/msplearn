@@ -12,7 +12,7 @@ def main():
         To delete, #delete
         to exit, #exit""")
         command = input("Enter the command:")
-        choice = {"#add":df.add,"#studentS":df.print_}
+        choice = {"#add":df.add,"#students":df.print_}
         choice_withid = {"#retrive":df.search,"#update":df.update,'#delete':df.delete}
         x = choice.keys()
         if command in choice.keys():
