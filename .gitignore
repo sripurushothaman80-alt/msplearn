@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.vscode/
+venv/
+.env
+/home/user/learn/python/projects/student_manage
